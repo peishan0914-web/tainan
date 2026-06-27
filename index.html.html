@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo Audio Guide Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: '#1A202C',
+                        tokyoRed: '#E63946',
+                        paper: '#F9F9FB',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F9F9FB; color: #1A202C; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3); }
+        .script-block:hover { background: rgba(230, 57, 70, 0.02); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="font-sans antialiased pb-20">
+
+    <!-- Header Section -->
+    <header class="sticky top-0 z-50 glass border-b border-gray-200 py-6 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <h1 class="text-3xl font-display font-bold text-navy mb-2">Tokyo Audio Guide</h1>
+            <div class="flex items-center justify-center gap-3 mt-4">
+                <span class="px-4 py-1 bg-white border border-gray-200 rounded-full text-sm font-medium shadow-sm">
+                    📍 晴空塔
+                </span>
+                <span class="flex items-center gap-1.5 px-4 py-1 bg-navy text-white rounded-full text-sm">
+                    <span>💬</span> 朋友風 (Friend)
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-3xl mx-auto px-6 py-12">
+        
+        <!-- Script Content -->
+        <section id="script-container" class="space-y-12">
+            
+            <!-- Block 1 -->
+            <div class="script-block flex flex-col md:flex-row gap-6 p-6 rounded-2xl">
+                <div class="md:w-24 shrink-0 font-display font-bold text-tokyoRed text-lg">00:00</div>
+                <div class="flex-1">
+                    <p class="text-sm italic text-gray-500 mb-2">[語氣：親切熱情、輕鬆活潑]</p>
+                    <p class="text-lg leading-8 text-gray-800">嗨！歡迎來到東京！我是你的導遊兼好朋友。現在我們就站在這座世界第一高塔——「東京晴空塔」的面前，是不是覺得非常壯觀？你可能會好奇，為什麼它的高度剛好是 634 公尺呢？這其實有個很浪漫的小祕密喔！在日語裡，「6-3-4」的發音聽起來就像「Musashi」（武藏），這正是東京這一帶古時候的地名。</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200"></div>
+
+            <!-- Block 2 -->
+            <div class="script-block flex flex-col md:flex-row gap-6 p-6 rounded-2xl">
+                <div class="md:w-24 shrink-0 font-display font-bold text-tokyoRed text-lg">00:50</div>
+                <div class="flex-1">
+                    <p class="text-sm italic text-gray-500 mb-2">[語氣：興奮、帶點神祕感]</p>
+                    <p class="text-lg leading-8 text-gray-800">走吧，我們搭乘超高速電梯直達 350 公尺處的「天望甲板」！這裡視野超好，整片東京就像模型一樣攤在腳下。不過，來到這裡一定要做的一件挑戰勇氣的事，就是去 340 樓找那塊「透明玻璃地板」。雖然它只有一小塊，但當你站上去，直接看著 340 公尺下的街道和車流，那種雙腳發軟的刺激感，絕對會讓你印象深刻！</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200"></div>
+
+            <!-- Block 3 -->
+            <div class="script-block flex flex-col md:flex-row gap-6 p-6 rounded-2xl">
+                <div class="md:w-24 shrink-0 font-display font-bold text-tokyoRed text-lg">01:40</div>
+                <div class="flex-1">
+                    <p class="text-sm italic text-gray-500 mb-2">[語氣：優美、感性]</p>
+                    <p class="text-lg leading-8 text-gray-800">接下來，我強烈建議你一定要去 450 公尺的「天望回廊」。這裡有一條像彩虹般的斜坡玻璃隧道，你會覺得自己像是在雲端漫步。我們的終點是 451.2 公尺的最高點「晴空佳境」（Sorakara Point）。如果你是在冬天早晨來的，還有機會看到白頭的富士山在遠處跟你打招呼呢！</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200"></div>
+
+            <!-- Block 4 -->
+            <div class="script-block flex flex-col md:flex-row gap-6 p-6 rounded-2xl">
+                <div class="md:w-24 shrink-0 font-display font-bold text-tokyoRed text-lg">02:30</div>
+                <div class="flex-1">
+                    <p class="text-sm italic text-gray-500 mb-2">[語氣：推薦、隨性]</p>
+                    <p class="text-lg leading-8 text-gray-800">逛完雲端，我們回到地面放鬆一下。塔下的「東京晴空街道」（Solamachi）絕對會讓你逛到不想回家！肚子餓的話，這裡各國美食應有盡有。逛累了，還可以去 5 樓的「墨田水族館」，看企鵝在開放式水池裡游泳。如果你打算回淺草，我建議你別搭電車，走那一條橫跨隅田川的「隅田步道」（Sumida River Walk）慢慢晃回去。</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200"></div>
+
+            <!-- Block 5 -->
+            <div class="script-block flex flex-col md:flex-row gap-6 p-6 rounded-2xl">
+                <div class="md:w-24 shrink-0 font-display font-bold text-tokyoRed text-lg">03:20</div>
+                <div class="flex-1">
+                    <p class="text-sm italic text-gray-500 mb-2">[語氣：溫暖、柔和]</p>
+                    <p class="text-lg leading-8 text-gray-800">最後，如果你待到晚上，記得抬頭看看晴空塔的燈光。它每天的主題都不太一樣：代表隅田川水的淡藍色「粹（Iki）」、展現江戶審美的優雅紫色「雅（Miyabi）」，還有充滿活力橘色的「幟（Nobori）」。希望今天的導覽讓你對晴空塔有了不一樣的感覺，我們下次見囉！</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <div class="mt-16 text-center">
+            <button onclick="window.open('https://docs.google.com', '_blank')" class="group inline-flex items-center gap-3 bg-tokyoRed text-white px-8 py-4 rounded-full font-bold shadow-lg hover:bg-red-700 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                <span>Export to Google Doc</span>
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            </button>
+        </div>
+
+    </main>
+</body>
+</html>
